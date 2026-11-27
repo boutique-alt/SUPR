@@ -392,7 +392,7 @@ export default function HomePage() {
                 SUPR Financing Services was founded on a simple truth: Indian businesses don't lack potential—they lack structured representation before credit underwriting committees.
               </p>
               <p className="text-sm text-slate-400 leading-relaxed">
-                Our partners have led corporate finance and multi-crore Capex desks inside top enterprises like <span className="text-white">Vedanta, PepsiCo, Asian Paints, Mondelez, and OLA Electric</span>, combined with four decades of hands-on MSME ground reality.
+                Our leadership combines four decades of senior banking and chartered accountancy pedigree with hands-on credit assessment, debt packaging, and MSME ground reality.
               </p>
 
               <div className="pt-2">
@@ -406,8 +406,8 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right 3-Person Snapshot Cards */}
-            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-6">
+            {/* Right 2-Person Snapshot Cards */}
+            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
               
               {/* Leader 1: Aditya Rawat */}
               <div className="bg-[#1F2937] rounded-xl p-5 border border-white/10 flex flex-col items-center text-center hover:border-[#C6A15B]/50 transition-all shadow-lg">
@@ -426,24 +426,7 @@ export default function HomePage() {
                 </p>
               </div>
 
-              {/* Leader 2: Prateek Khendelwal */}
-              <div className="bg-[#1F2937] rounded-xl p-5 border border-white/10 flex flex-col items-center text-center hover:border-[#C6A15B]/50 transition-all shadow-lg">
-                <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-[#C6A15B] mb-4 relative shadow-lg">
-                  <Image 
-                    src="/team/prateek.jpg" 
-                    alt="Prateek Khendelwal, CA"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-                <h4 className="text-base font-serif font-bold text-white">Prateek Khendelwal</h4>
-                <p className="text-[11px] text-[#C6A15B] font-medium uppercase tracking-wider mt-0.5 font-nav">CA | 18+ Yrs Exp</p>
-                <p className="text-xs text-slate-400 mt-2 line-clamp-3">
-                  Ex-Director OLA Electric, Vedanta, PepsiCo. Debt Syndication & Structured Credit.
-                </p>
-              </div>
-
-              {/* Leader 3: Surbhi Rawat */}
+              {/* Leader 2: Surbhi Rawat */}
               <div className="bg-[#1F2937] rounded-xl p-5 border border-white/10 flex flex-col items-center text-center hover:border-[#C6A15B]/50 transition-all shadow-lg">
                 <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-[#C6A15B] mb-4 relative shadow-lg">
                   <Image 

@@ -16,7 +16,7 @@ import {
 
 export const metadata = {
   title: "About Us & Leadership | SUPR Financing Services",
-  description: "Meet the executive team behind SUPR Financing Services: Mr. Aditya Rawat, Prateek Khendelwal, and Mrs. Surbhi Rawat. Combining 40+ years of institutional corporate finance and MSME credit advisory.",
+  description: "Meet the executive team behind SUPR Financing Services: Mr. Aditya Rawat and Mrs. Surbhi Rawat. Combining 40+ years of senior banking pedigree and specialized MSME credit advisory.",
 };
 
 export default function AboutPage() {
@@ -143,81 +143,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* LEADER 2: PRATEEK KHENDELWAL */}
-        <div className="bg-gradient-to-br from-[#0B1528] to-[#080E1E] rounded-2xl p-8 sm:p-12 border border-[#C5A059]/30 shadow-2xl relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            
-            {/* Image Column */}
-            <div className="lg:col-span-4 flex flex-col items-center text-center">
-              <div className="relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-[#C5A059] shadow-2xl gold-border-glow">
-                <Image
-                  src="/team/prateek.jpg"
-                  alt="Prateek Khendelwal, CA"
-                  fill
-                  className="object-cover object-top"
-                  priority
-                />
-              </div>
-              <div className="mt-4">
-                <h3 className="text-2xl font-serif font-bold text-white">Prateek Khendelwal</h3>
-                <p className="text-sm text-[#DFC688] font-semibold mt-0.5">CA | Partner</p>
-                <div className="mt-2 inline-block bg-[#13223D] text-[#C5A059] text-xs px-3 py-1 rounded-full border border-[#C5A059]/20 font-mono">
-                  18+ Years Corporate Finance & Debt
-                </div>
-              </div>
-            </div>
-
-            {/* Profile Narrative Column */}
-            <div className="lg:col-span-8 space-y-5">
-              <div className="border-b border-white/10 pb-4">
-                <h4 className="text-lg font-serif font-bold text-white">
-                  Chartered Accountant | 18+ Years in Corporate Finance, Debt Syndication & Structured Credit
-                </h4>
-                <p className="text-xs uppercase tracking-wider text-[#C5A059] mt-1 font-mono">
-                  Ex-Director OLA Electric | Vedanta | PepsiCo | Asian Paints | Mondelez
-                </p>
-              </div>
-
-              <p className="text-sm text-slate-300 leading-relaxed">
-                Prateek Khandelwal is a Chartered Accountant with over 18 years of experience across blue-chip corporate finance leadership and debt-focused capital advisory. Having operated on both sides of the table—leading large-scale Capex and supply chain financing inside major enterprises and structuring complex debt transactions as an advisor—he brings institutional discipline and sharp credit execution to every mandate.
-              </p>
-
-              <p className="text-sm text-slate-400 leading-relaxed">
-                In his advisory practice, Prateek specialises in debt syndication, structured credit, and special-situation financing across large corporates, real estate-backed platforms, NBFCs, and growth-stage enterprises. He has closed bespoke debt solutions across PSU and private banks, NBFCs, AIFs, and private credit funds. Prateek also brings strong execution depth in NCLT / IBC-led distressed debt and special situation mandates.
-              </p>
-
-              {/* Core Strengths */}
-              <div className="pt-2">
-                <h5 className="text-xs font-semibold uppercase tracking-wider text-white mb-3 flex items-center gap-2">
-                  <Briefcase className="w-4 h-4 text-[#C5A059]" />
-                  <span>Core Strengths & Advisory Depth</span>
-                </h5>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-300">
-                  <div className="flex items-start gap-2 bg-[#080E1E] p-2.5 rounded border border-white/5">
-                    <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span><strong>Debt Syndication & Structured Credit:</strong> End-to-end term loans, working capital, and private credit across AIFs/Banks.</span>
-                  </div>
-                  <div className="flex items-start gap-2 bg-[#080E1E] p-2.5 rounded border border-white/5">
-                    <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span><strong>Blue-Chip Corporate Pedigree:</strong> Proven leadership in managing large-scale Capex at Vedanta, PepsiCo & OLA.</span>
-                  </div>
-                  <div className="flex items-start gap-2 bg-[#080E1E] p-2.5 rounded border border-white/5">
-                    <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span><strong>Credit Underwriting & Deal Packaging:</strong> Formulating bankable Information Memoranda (IMs) and financial projections.</span>
-                  </div>
-                  <div className="flex items-start gap-2 bg-[#080E1E] p-2.5 rounded border border-white/5">
-                    <CheckCircle2 className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span><strong>Distressed Debt & NCLT/IBC:</strong> Stressed-asset valuation, resolution structuring, and multi-lender negotiations.</span>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-        </div>
-
-        {/* LEADER 3: SURBHI RAWAT */}
+        {/* LEADER 2: SURBHI RAWAT */}
         <div className="bg-gradient-to-br from-[#0B1528] to-[#080E1E] rounded-2xl p-8 sm:p-12 border border-[#C5A059]/30 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
