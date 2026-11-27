@@ -93,11 +93,6 @@ export function Footer() {
                 <Mail className="w-4 h-4 text-[#C5A059] shrink-0" />
                 <span className="break-all">suprfinancing@gmail.com</span>
               </div>
-              <div className="pt-2">
-                <span className="inline-block text-xs bg-[#13223D] text-slate-300 px-3 py-1 rounded border border-[#C5A059]/20 font-mono">
-                  suprfinancing.in
-                </span>
-              </div>
             </div>
           </div>
 
