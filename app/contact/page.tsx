@@ -51,7 +51,7 @@ export default function ContactPage() {
             <span>Confidential Financial Assessment</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-serif font-bold text-[#1F242E] tracking-tight max-w-4xl mx-auto leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-serif font-bold text-[#1F242E] tracking-normal max-w-4xl mx-auto leading-[1.3] sm:leading-[1.26]">
             Structure Your Credit Requirement with{" "}
             <span className="text-[#B88728]">Senior Advisors</span>
           </h1>

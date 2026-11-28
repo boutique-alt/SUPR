@@ -17,7 +17,8 @@ import {
   Sparkles,
   PieChart,
   Target,
-  Clock
+  Clock,
+  Network
 } from "lucide-react";
 
 export default function HomePage() {
@@ -147,12 +148,8 @@ export default function HomePage() {
             {/* Top Short Gold Decorative Bar */}
             <div className="w-14 sm:w-16 h-[2.5px] bg-[#D6B265] mb-4 sm:mb-6" />
 
-            {/* Exact Main Headline Matching Reference:
-                Arranging Debt for
-                MSMEs & Corporates
-                With Institutional Rigour
-            */}
-            <h1 className="text-[28px] sm:text-[38px] md:text-[46px] lg:text-[54px] font-serif font-bold text-[#1F242E] tracking-tight leading-[1.12]">
+            {/* Exact Main Headline Matching Reference with relaxed leading and tracking */}
+            <h1 className="text-[28px] sm:text-[38px] md:text-[46px] lg:text-[52px] font-serif font-bold text-[#1F242E] tracking-normal leading-[1.24] sm:leading-[1.22] md:leading-[1.20]">
               Arranging Debt for <br />
               <span className="text-[#D6B265] font-serif font-bold">MSMEs &amp; Corporates</span> <br />
               With Institutional Rigour
@@ -275,7 +272,7 @@ export default function HomePage() {
                   No Third-Party Guarantee Required
                 </span>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-serif font-bold text-white leading-snug">
+              <h2 className="text-2xl sm:text-3xl font-serif font-bold text-white tracking-normal leading-[1.3]">
                 Specialized in CGTMSE Loans for Micro & Small Enterprises
               </h2>
               <p className="text-sm text-[#CBD5E1] max-w-3xl leading-relaxed">
@@ -305,7 +302,7 @@ export default function HomePage() {
             <span className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-[#8C6D2B] font-bold font-nav">
               Comprehensive Capital Suite
             </span>
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#20242B] px-2">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#20242B] px-2 tracking-normal leading-[1.3] sm:leading-[1.28]">
               Debt Products Engineered for Every Stage of Enterprise Growth
             </h3>
             <p className="text-xs sm:text-sm md:text-base text-[#4A5568] px-2">
@@ -385,7 +382,7 @@ export default function HomePage() {
               <span className="text-xs uppercase tracking-[0.25em] text-[#C6A15B] font-semibold font-nav">
                 Institutional Pedigree
               </span>
-              <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white">
+              <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white tracking-normal leading-[1.3] sm:leading-[1.26]">
                 Led by Veteran Chartered Accountants & Corporate Finance Executives
               </h2>
               <p className="text-sm text-slate-300 leading-relaxed">
@@ -394,6 +391,14 @@ export default function HomePage() {
               <p className="text-sm text-slate-400 leading-relaxed">
                 Our leadership combines four decades of senior banking and chartered accountancy pedigree with hands-on credit assessment, debt packaging, and MSME ground reality.
               </p>
+
+              {/* Nationwide Partner CA Network Note */}
+              <div className="bg-[#1F2937]/90 rounded-lg p-3.5 border border-[#C6A15B]/30 flex items-start gap-3">
+                <Network className="w-5 h-5 text-[#C6A15B] shrink-0 mt-0.5" />
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  <strong className="text-white">Pan-India CA Partner Network:</strong> We collaborate with a trusted network of practicing Chartered Accountants across India, marrying localized regional insights with centralized institutional debt underwriting.
+                </p>
+              </div>
 
               <div className="pt-2">
                 <Link

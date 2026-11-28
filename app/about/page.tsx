@@ -12,7 +12,9 @@ import {
   ArrowRight,
   Target,
   Sparkles,
-  ChevronRight
+  ChevronRight,
+  Network,
+  MapPin
 } from "lucide-react";
 
 export const metadata = {
@@ -59,7 +61,7 @@ export default function AboutPage() {
             <span>Institutional Leadership & Pedigree</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-serif font-bold text-[#1F242E] tracking-tight max-w-4xl mx-auto leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-serif font-bold text-[#1F242E] tracking-normal max-w-4xl mx-auto leading-[1.3] sm:leading-[1.26]">
             Bridging the Divide Between <span className="text-[#B88728]">MSME Ambition</span> & Lender Scrutiny
           </h1>
 
@@ -69,6 +71,44 @@ export default function AboutPage() {
             SUPR Financing Services was founded on the conviction that worthy enterprises should never fail to scale due to lack of structured debt capital. We bring institutional discipline, senior banking rigor, and deep MSME empathy to every transaction.
           </p>
         </div>
+        {/* NATIONWIDE PARTNER CA NETWORK SHOWCASE */}
+        <div className="bg-gradient-to-br from-[#FAF6EE] to-[#F4ECE0] rounded-2xl p-6 sm:p-10 border border-[#D6B265]/50 shadow-md relative overflow-hidden">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-[#D6B265]/30 pb-6 mb-6">
+            <div>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#D6B265]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#8F6B1D] mb-2">
+                <Network className="w-3.5 h-3.5 text-[#B88728]" />
+                <span>Pan-India Collaboration</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#1F242E] tracking-normal">
+                Nationwide Advisory Network &amp; CA Partnerships
+              </h3>
+            </div>
+            <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-[#8F6B1D] bg-white/80 px-3.5 py-1.5 rounded-lg border border-[#D6B265]/30">
+              <MapPin className="w-3.5 h-3.5 text-[#B88728]" />
+              <span>Active Collaborations Across All Major Indian Hubs</span>
+            </div>
+          </div>
+
+          <p className="text-xs sm:text-sm text-[#4F5765] leading-relaxed mb-6">
+            Beyond our central advisory desk in Gurugram, SUPR Financing Services actively collaborates with an extensive network of practicing Chartered Accountants and finance professionals across India. By partnering with regional CAs, we blend on-the-ground industrial reality with institutional credit packaging—delivering seamless syndication, swift sanction query resolution, and trusted local representation nationwide.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Local Industrial Intelligence</p>
+              <p className="text-[#5C6475] leading-relaxed">Direct pulse on regional MSME clusters, manufacturing belts, and trade corridors across India.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Centralized Debt Structuring</p>
+              <p className="text-[#5C6475] leading-relaxed">Institutional CMA preparation, ratio modeling, and committee-ready credit presentations.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Seamless Borrower Experience</p>
+              <p className="text-[#5C6475] leading-relaxed">Clients receive trusted advisory from their primary accountants alongside our institutional banking reach.</p>
+            </div>
+          </div>
+        </div>
+
       </section>
 
       {/* CORE LEADERSHIP DETAILED PROFILES */}
@@ -222,6 +262,44 @@ export default function AboutPage() {
           </div>
         </div>
 
+        {/* NATIONWIDE PARTNER CA NETWORK SHOWCASE */}
+        <div className="bg-gradient-to-br from-[#FAF6EE] to-[#F4ECE0] rounded-2xl p-6 sm:p-10 border border-[#D6B265]/50 shadow-md relative overflow-hidden">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-[#D6B265]/30 pb-6 mb-6">
+            <div>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#D6B265]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#8F6B1D] mb-2">
+                <Network className="w-3.5 h-3.5 text-[#B88728]" />
+                <span>Pan-India Collaboration</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#1F242E] tracking-normal">
+                Nationwide Advisory Network &amp; CA Partnerships
+              </h3>
+            </div>
+            <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-[#8F6B1D] bg-white/80 px-3.5 py-1.5 rounded-lg border border-[#D6B265]/30">
+              <MapPin className="w-3.5 h-3.5 text-[#B88728]" />
+              <span>Active Collaborations Across All Major Indian Hubs</span>
+            </div>
+          </div>
+
+          <p className="text-xs sm:text-sm text-[#4F5765] leading-relaxed mb-6">
+            Beyond our central advisory desk in Gurugram, SUPR Financing Services actively collaborates with an extensive network of practicing Chartered Accountants and finance professionals across India. By partnering with regional CAs, we blend on-the-ground industrial reality with institutional credit packaging—delivering seamless syndication, swift sanction query resolution, and trusted local representation nationwide.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Local Industrial Intelligence</p>
+              <p className="text-[#5C6475] leading-relaxed">Direct pulse on regional MSME clusters, manufacturing belts, and trade corridors across India.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Centralized Debt Structuring</p>
+              <p className="text-[#5C6475] leading-relaxed">Institutional CMA preparation, ratio modeling, and committee-ready credit presentations.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Seamless Borrower Experience</p>
+              <p className="text-[#5C6475] leading-relaxed">Clients receive trusted advisory from their primary accountants alongside our institutional banking reach.</p>
+            </div>
+          </div>
+        </div>
+
       </section>
 
       {/* DEAL EXECUTION ROADMAP */}
@@ -232,7 +310,7 @@ export default function AboutPage() {
             <span className="text-xs uppercase tracking-[0.22em] text-[#8F6B1D] font-bold">
               Execution Methodology
             </span>
-            <h2 className="text-2xl sm:text-4xl font-serif font-bold text-[#1F242E]">
+            <h2 className="text-2xl sm:text-4xl font-serif font-bold text-[#1F242E] tracking-normal leading-[1.32] sm:leading-[1.28]">
               How We Turn Complex Files into Sanctioned Capital
             </h2>
             <div className="w-12 h-[2px] bg-[#D6B265] mx-auto mt-2 mb-3 rounded-full" />
@@ -278,6 +356,44 @@ export default function AboutPage() {
           </div>
 
         </div>
+        {/* NATIONWIDE PARTNER CA NETWORK SHOWCASE */}
+        <div className="bg-gradient-to-br from-[#FAF6EE] to-[#F4ECE0] rounded-2xl p-6 sm:p-10 border border-[#D6B265]/50 shadow-md relative overflow-hidden">
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-[#D6B265]/30 pb-6 mb-6">
+            <div>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#D6B265]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#8F6B1D] mb-2">
+                <Network className="w-3.5 h-3.5 text-[#B88728]" />
+                <span>Pan-India Collaboration</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#1F242E] tracking-normal">
+                Nationwide Advisory Network &amp; CA Partnerships
+              </h3>
+            </div>
+            <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-[#8F6B1D] bg-white/80 px-3.5 py-1.5 rounded-lg border border-[#D6B265]/30">
+              <MapPin className="w-3.5 h-3.5 text-[#B88728]" />
+              <span>Active Collaborations Across All Major Indian Hubs</span>
+            </div>
+          </div>
+
+          <p className="text-xs sm:text-sm text-[#4F5765] leading-relaxed mb-6">
+            Beyond our central advisory desk in Gurugram, SUPR Financing Services actively collaborates with an extensive network of practicing Chartered Accountants and finance professionals across India. By partnering with regional CAs, we blend on-the-ground industrial reality with institutional credit packaging—delivering seamless syndication, swift sanction query resolution, and trusted local representation nationwide.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Local Industrial Intelligence</p>
+              <p className="text-[#5C6475] leading-relaxed">Direct pulse on regional MSME clusters, manufacturing belts, and trade corridors across India.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Centralized Debt Structuring</p>
+              <p className="text-[#5C6475] leading-relaxed">Institutional CMA preparation, ratio modeling, and committee-ready credit presentations.</p>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-[#E8DFCE] shadow-xs">
+              <p className="font-bold text-[#1F242E] mb-1">Seamless Borrower Experience</p>
+              <p className="text-[#5C6475] leading-relaxed">Clients receive trusted advisory from their primary accountants alongside our institutional banking reach.</p>
+            </div>
+          </div>
+        </div>
+
       </section>
 
     </div>
