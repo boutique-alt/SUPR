@@ -30,10 +30,38 @@ export default function ContactPage() {
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [waUrl, setWaUrl] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+
+    // Construct formatted WhatsApp message
+    const messageLines = [
+      `*New Debt Requirement - SUPR Financing Services*`,
+      `---------------------------------------`,
+      `👤 *Promoter / Director:* ${formData.fullName}`,
+      `🏢 *Enterprise / Company:* ${formData.companyName}`,
+      `📞 *Phone (WhatsApp):* ${formData.phone}`,
+      `✉️ *Corporate Email:* ${formData.email}`,
+      `🏦 *Facility Required:* ${formData.facilityType}`,
+      `💰 *Estimated Capital:* ${formData.loanQuantum}`,
+      `🛡️ *Collateral Status:* ${formData.collateralStatus}`,
+      formData.message ? `📝 *Details / Notes:* ${formData.message}` : null,
+      `---------------------------------------`,
+      `_Sent via suprfinancing.in priority debt assessment form_`
+    ].filter(Boolean).join("\n");
+
+    const targetNumber = "919818596803";
+    const encodedMessage = encodeURIComponent(messageLines);
+    const generatedUrl = `https://api.whatsapp.com/send?phone=${targetNumber}&text=${encodedMessage}`;
+
+    setWaUrl(generatedUrl);
     setSubmitted(true);
+
+    // Automatically trigger WhatsApp in new tab/app
+    if (typeof window !== "undefined") {
+      window.open(generatedUrl, "_blank", "noopener,noreferrer");
+    }
   };
 
   return (
@@ -171,22 +199,40 @@ export default function ContactPage() {
             <div className="bg-white rounded-2xl p-6 sm:p-9 border border-[#D6B265]/40 shadow-xl shadow-[#D6B265]/10 relative">
               
               {submitted ? (
-                <div className="py-12 text-center space-y-5">
+                <div className="py-10 text-center space-y-5">
                   <div className="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-300 text-emerald-600 flex items-center justify-center mx-auto shadow-sm">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-[#1F242E]">
-                    Requirement Successfully Submitted
+                    Opening WhatsApp with Your Details
                   </h3>
                   <p className="text-sm text-[#5C6475] max-w-md mx-auto leading-relaxed">
-                    Thank you, <span className="text-[#1F242E] font-semibold">{formData.fullName}</span>. An advisory partner will review your business requirements and contact you at <span className="text-[#B88728] font-bold">{formData.phone}</span> shortly.
+                    Thank you, <span className="text-[#1F242E] font-semibold">{formData.fullName}</span>. Your credit inquiry details have been packaged. WhatsApp should automatically open with your requirement.
                   </p>
-                  <button
-                    onClick={() => setSubmitted(false)}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-md bg-[#1F242E] text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0D1520] transition-colors"
-                  >
-                    Submit Another Inquiry
-                  </button>
+
+                  {/* Direct WhatsApp Click Link if popup blocked */}
+                  {waUrl && (
+                    <div className="pt-2">
+                      <a
+                        href={waUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-[#25D366]/25 transition-all"
+                      >
+                        <span>Click to Open WhatsApp Chat</span>
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    </div>
+                  )}
+
+                  <div className="pt-3">
+                    <button
+                      onClick={() => setSubmitted(false)}
+                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-md bg-[#1F242E] text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0D1520] transition-colors cursor-pointer"
+                    >
+                      Submit Another Inquiry
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
