@@ -90,10 +90,10 @@ export function Header() {
               <ArrowUpRight className="w-3.5 h-3.5 text-[#111827] stroke-[2.5]" />
             </Link>
 
-            {/* Hamburger Menu (Present in reference on desktop & mobile) */}
+            {/* Hamburger Menu (Mobile Only - Hidden on Desktop) */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-1 sm:p-1.5 text-white hover:text-[#D6B265] transition-colors"
+              className="p-1 sm:p-1.5 text-white hover:text-[#D6B265] transition-colors md:hidden"
               aria-label="Toggle Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6 stroke-[2]" />}
